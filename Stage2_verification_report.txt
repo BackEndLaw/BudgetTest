@@ -1,24 +1,14 @@
 === Date ===
-Fri Dec  4 19:03:55 CST 2026
+Fri Dec  4 20:02:04 CST 2026
 === Lean version ===
 Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
-=== Git commit ===
-fatal: ambiguous argument 'HEAD': unknown revision or path not in the working tree.
-Use '--' to separate paths from revisions, like this:
-'git <command> [<revision>...] -- [<file>...]'
-HEAD
-=== Working tree ===
+=== Git commit before verification ===
+deae93682703c4013879aeae4f2b003521b86cbf
+=== Working tree before verification ===
+ M Stage2_verification_report.txt
 ?? .github/
 ?? .gitignore
-?? BudgetLawStage1.lean
-?? BudgetTest.lean
-?? BudgetTest/
 ?? README.md
-?? RiemannBridgeStage2_check.lean
-?? Stage2_verification_report.txt
-?? lake-manifest.json
-?? lakefile.toml
-?? lean-toolchain
 === File hash ===
 f7ea8f613983f87a03cfbdf81d174ec5cf58ff35fea9529ab7e3e75282d4f669 *RiemannBridgeStage2_check.lean
 === Lean verification ===
